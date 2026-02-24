@@ -1,0 +1,16 @@
+# SmartFace Attendance System Dependencies
+
+# Face Recognition
+face-recognition>=1.3.0
+dlib>=19.22.0
+
+# Computer Vision
+opencv-python>=4.5.0
+numpy>=1.21.0
+
+# Database
+pandas>=1.3.0
+openpyxl>=3.0.0
+
+# Utilities
+glob2>=0.7
